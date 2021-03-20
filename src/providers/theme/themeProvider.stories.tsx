@@ -53,14 +53,7 @@ const LabRat = (): React.ReactElement => {
           datetime: new Date(),
           humanized: true,
         }}
-        status={PaymentStatus.COMPLETE}
-        strings={{
-          txStatus: {
-            failed: 'Payment failed :(',
-            pending: 'Waiting for payment',
-            complete: 'Paid! Redirecting...',
-          },
-        }}
+        status={PaymentStatus.PENDING}
       />
     </>
   );
